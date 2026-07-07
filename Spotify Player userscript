@@ -38,7 +38,7 @@
 
 
   const CLIENT_ID    = ''; 
-  const REDIRECT_URI = '';
+  const REDIRECT_URI = 'https://shreyasjain2.github.io/Portfolio/';
 
   const SCOPES = [
     'streaming',
