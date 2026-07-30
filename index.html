@@ -2018,14 +2018,14 @@
 
             window.addEventListener('scroll', () => {
                 if (window.sfx.initialized && !window.sfx.spotifyActive) {
-                    if (window.scrollY > 50 && !fmActive) {
+                    if (window.scrollY > 200 && !fmActive) {
                         window.sfx.bgm.pause();
                     } else {
                         if (window.sfx.bgm.paused) window.sfx.bgm.play().catch(e => { });
                     }
                 }
 
-                if (fmActive && window.scrollY < 50) {
+                if (fmActive && window.scrollY < 200) {
                     fmActive = false;
                     fmCanvas.style.display = 'none';
                     topPipeCanvas.style.display = 'none';
