@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Shreyas Jain</title>
     <meta name="description"
-        content="Shreyas Jain — ML Engineer, AI Developer. Building intelligent systems at the intersection of mathematics and machine learning." />
+        content="Shreyas Jain — Software Engineer at Verint. Agentic voice AI, LLM automation and production AI systems. Previously TJM Labs, Samsung R&amp;D, Cognizant." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -412,6 +412,43 @@
             font-size: 13px;
             color: var(--text-dim);
             line-height: 1.7;
+        }
+
+        .quest-points {
+            list-style: none;
+            font-size: 13px;
+            color: var(--text-dim);
+            line-height: 1.7;
+        }
+
+        .quest-points li {
+            position: relative;
+            padding-left: 18px;
+            margin-bottom: 8px;
+        }
+
+        .quest-points li::before {
+            content: '\25B8';
+            position: absolute;
+            left: 0;
+            color: var(--green);
+        }
+
+        .quest-points strong {
+            color: var(--text-hi);
+            font-weight: 700;
+        }
+
+        .quest-hl {
+            color: var(--amber);
+            font-weight: 700;
+        }
+
+        .sub-header {
+            font-family: var(--pixel);
+            font-size: 10px;
+            color: var(--text-dim);
+            margin: 40px 0 16px;
         }
 
         .quest-xp {
@@ -935,7 +972,7 @@
             <span class="nav-logo">SJ://</span>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
-                <li><a href="#experience">Quests</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Inventory</a></li>
                 <li><a href="#achievements">Badges</a></li>
                 <li><a href="#skills">Stats</a></li>
@@ -964,29 +1001,29 @@
                 </div>
                 <div class="quest-card reveal" style="max-width:720px;">
                     <p style="margin-bottom:14px;">
-                        ML developer at <span style="color:var(--cyan)">RV College of Engineering</span>, Bangalore,
-                        pursuing B.Tech in <span style="color:var(--amber)">Artificial Intelligence</span>.
+                        Software Engineer at <span style="color:var(--cyan)">Verint</span>, Bengaluru, building
+                        <span style="color:var(--green)">conversational voice AI agents</span> and
+                        <span style="color:var(--green)">intelligent desktop automation</span>.
                     </p>
                     <p style="margin-bottom:14px;">
-                        Obsessed with the <span style="color:var(--green)">mathematics inside LLMs</span> — how
-                        attention composes,
-                        how transformers represent structure, and what makes reasoning emerge at scale.
-                        Also deep into <span style="color:var(--green)">Reinforcement Learning</span> — training agents
-                        to act well
-                        in worlds they discover themselves.
+                        Before that I was a Forward Deployed Engineer at <span style="color:var(--cyan)">TJM Labs</span>,
+                        shipping LLM voice agents that resolved <span style="color:var(--amber)">80%+ of pharmacy calls</span>
+                        end to end and a hybrid rule-based + LLM pipeline that filled
+                        <span style="color:var(--amber)">85%+ of prescriptions</span> autonomously across US pharmacies.
+                        I also interned at Verint, Samsung R&amp;D and Cognizant.
                     </p>
                     <p>
-                        I build things: RL-driven drone swarms, AI medical examiners with 3D avatars,
-                        multi-agent frameworks, and multiplayer games. When I'm not coding,
-                        I'm probably competing in hackathons or mentoring teams at my college clubs.
+                        I like taking AI from demo to production: evals, observability, fail-closed safety checks.
+                        B.Tech in AI &amp; ML at <span style="color:var(--cyan)">RV College of Engineering</span>
+                        (GPA <span style="color:var(--amber)">8.91</span>). Outside work: hackathons, RL, and mentoring.
                     </p>
                     <div class="quest-xp" style="margin-top:20px;">
-                        <span class="xp-tag">LLM Mathematics</span>
+                        <span class="xp-tag">Agentic AI</span>
+                        <span class="xp-tag">Voice AI</span>
+                        <span class="xp-tag">LLM Evals</span>
+                        <span class="xp-tag">Desktop Automation</span>
                         <span class="xp-tag">Reinforcement Learning</span>
-                        <span class="xp-tag">Generative AI</span>
-                        <span class="xp-tag">Multi-Agent Systems</span>
-                        <span class="xp-tag">PyTorch</span>
-                        <span class="xp-tag">Computer Vision</span>
+                        <span class="xp-tag">Python</span>
                     </div>
                 </div>
             </div>
@@ -997,64 +1034,126 @@
             <div class="container">
                 <div class="level-header reveal">
                     <span class="level-num">LVL 02</span>
-                    <span class="level-title">Quest Log</span>
+                    <span class="level-title">Work Experience</span>
                     <span class="level-line"></span>
                 </div>
                 <div class="quest-log">
 
                     <div class="quest-card reveal">
-                        <div class="quest-status completed">// QUEST COMPLETE</div>
-                        <div class="quest-title">Software Engineer Intern</div>
-                        <div class="quest-company">Verint Solutions &middot; May 2025 - Jul 2025 &middot; Bengaluru
-                        </div>
-                        <div class="quest-desc">Worked on AI/ML, GenAI, MLOps, and Automation projects. Presented at the
-                            Verint Internship Projects Expo 2025 — showcasing innovations in CX Automation.</div>
+                        <div class="quest-status active">// ACTIVE QUEST</div>
+                        <div class="quest-title">Software Engineer I</div>
+                        <div class="quest-company">Verint Systems Inc. &middot; Jun 2026 - Present &middot; Bengaluru</div>
+                        <ul class="quest-points">
+                            <li><strong>Conversational Voice AI Agents:</strong> Built LLM-powered voice agents on an ASR &rarr; LLM &rarr; TTS pipeline, with prompt engineering, tool/function calling and dialogue-state management to automate multi-turn customer conversations end to end.</li>
+                            <li><strong>Intelligent Desktop Automation:</strong> Developed desktop automation features in Python/C# that combine Windows UI Automation with ML-based screen understanding, so repetitive enterprise workflows run without manual steps.</li>
+                        </ul>
                         <div class="quest-xp">
-                            <span class="xp-tag">+500 XP</span>
-                            <span class="xp-tag">AI/ML</span>
-                            <span class="xp-tag">GenAI</span>
-                            <span class="xp-tag">MLOps</span>
+                            <span class="xp-tag">Voice AI</span>
+                            <span class="xp-tag">LLM Agents</span>
+                            <span class="xp-tag">Python</span>
+                            <span class="xp-tag">C#</span>
+                            <span class="xp-tag">Windows UIA</span>
                         </div>
                     </div>
 
                     <div class="quest-card reveal">
                         <div class="quest-status completed">// QUEST COMPLETE</div>
-                        <div class="quest-title">Samsung Research Intern</div>
-                        <div class="quest-company">Samsung R&amp;D Institute India &middot; Sep 2024 - Jun 2025 &middot;
-                            Remote</div>
-                        <div class="quest-desc">Samsung PRISM project — fine-tuned LLMs for structured information
-                            extraction using the 4W framework (what, when, where, who). Experimented with different LoRA
-                            ranks and configurations for mobile applications.</div>
+                        <div class="quest-title">Software Engineer I &mdash; Forward Deployed Engineer</div>
+                        <div class="quest-company">TJM Labs &middot; Dec 2025 - Jun 2026 &middot; Bengaluru</div>
+                        <ul class="quest-points">
+                            <li><strong>Agentic Voice AI for Pharmacies:</strong> Built LLM voice agents (Retell, Cartesia TTS, Telnyx) for inbound and outbound patient calls: identity verification, refills, payment, shipping and pickup scheduling. <span class="quest-hl">80%+ of calls resolved without staff</span> at <span class="quest-hl">125+ calls/day</span> per pharmacy.</li>
+                            <li><strong>Agentic Call Evaluation:</strong> Reviewed agent conversations against call logs to catch failure modes (date misparsing, unconfirmed payment consent, over-eager transfers) and fed fixes back into prompts and tools, with a safe-transfer fallback to pharmacists. Part of the team on a URAC-accredited AI-in-healthcare product.</li>
+                            <li><strong>LLM Prescription Automation:</strong> Worked on a hybrid rule-based + LLM pipeline that fills prescriptions from voice calls and e-scripts, processing <span class="quest-hl">85%+ of scripts autonomously</span>, backed by an offline evaluation harness of regression cases from production errors.</li>
+                            <li><strong>Production Automation at Scale:</strong> Deployed Python agents across US pharmacies that drive PMS software (PioneerRx, Liberty, Pharmetika) through Windows UI Automation, keyboard control and an LLM-OCR fallback, with fail-closed safety checks.</li>
+                            <li><strong>Observability &amp; Infra:</strong> Diagnosed production failures with Axiom (APL) logs and traces, turned production cases into de-identified pytest fixtures, tuned AWS autoscaling for real-time voice servers, and shipped through GitHub Actions under HIPAA-compliant PHI handling.</li>
+                        </ul>
                         <div class="quest-xp">
-                            <span class="xp-tag">+800 XP</span>
+                            <span class="xp-tag">Retell</span>
+                            <span class="xp-tag">Telnyx</span>
+                            <span class="xp-tag">LLM Evals</span>
+                            <span class="xp-tag">UI Automation</span>
+                            <span class="xp-tag">AWS</span>
+                            <span class="xp-tag">Axiom</span>
+                            <span class="xp-tag">HIPAA</span>
+                        </div>
+                    </div>
+
+                    <div class="quest-card reveal">
+                        <div class="quest-status completed">// QUEST COMPLETE</div>
+                        <div class="quest-title">Software Developer Intern</div>
+                        <div class="quest-company">Verint Systems Inc. &middot; May 2025 - Jul 2025 &middot; Bengaluru (On-site)</div>
+                        <ul class="quest-points">
+                            <li><strong>Natural-Language-to-Analytics:</strong> Built an NL-to-query system that turned <span class="quest-hl">1000+ natural-language queries</span> into structured queries, feeding <span class="quest-hl">12+ real-time dashboards</span> with Python, SQL and charting libraries.</li>
+                            <li><strong>Semantic Query Parsing:</strong> Designed a query-understanding engine with entity and intent extraction that resolves <span class="quest-hl">80+ variations</span> of customer data dimensions to the backend schema.</li>
+                            <li><strong>Automated Data Pipeline:</strong> Automated extraction, transformation and dashboard rendering over <span class="quest-hl">58,000+ customer records</span> with Pandas, cutting manual reporting effort by <span class="quest-hl">80%</span>.</li>
+                            <li>Presented at the Verint Internship Projects Expo 2025.</li>
+                        </ul>
+                        <div class="quest-xp">
+                            <span class="xp-tag">NL-to-SQL</span>
+                            <span class="xp-tag">Python</span>
+                            <span class="xp-tag">SQL</span>
+                            <span class="xp-tag">Pandas</span>
+                            <span class="xp-tag">Dashboards</span>
+                        </div>
+                    </div>
+
+                    <div class="quest-card reveal">
+                        <div class="quest-status completed">// QUEST COMPLETE</div>
+                        <div class="quest-title">Project Intern</div>
+                        <div class="quest-company">Samsung R&amp;D Institute &middot; Sep 2024 - Mar 2025 &middot; Bengaluru</div>
+                        <ul class="quest-points">
+                            <li><strong>Conversation Analysis:</strong> Analyzed <span class="quest-hl">13,000+ daily user conversations</span> to extract insights for mobile assistant context learning (Samsung PRISM, 4W structured extraction).</li>
+                            <li><strong>Model Training &amp; Optimization:</strong> Trained and fine-tuned <span class="quest-hl">9 LLMs</span> with 50&ndash;100 training iterations each, experimenting with LoRA ranks and configurations.</li>
+                            <li><strong>High-Accuracy NL Analysis:</strong> Built a training pipeline that reached <span class="quest-hl">91%+ accuracy</span> across multiple LLMs.</li>
+                        </ul>
+                        <div class="quest-xp">
                             <span class="xp-tag">LLM Fine-tuning</span>
+                            <span class="xp-tag">LoRA</span>
                             <span class="xp-tag">NLP</span>
                             <span class="xp-tag">Research</span>
                         </div>
                     </div>
 
                     <div class="quest-card reveal">
-                        <div class="quest-status active">// ACTIVE QUEST</div>
-                        <div class="quest-title">Nexus Lead</div>
-                        <div class="quest-company">Team Dhi, RVCE &middot; Jan 2025 - Apr 2026</div>
-                        <div class="quest-desc">Leading AI/ML initiatives. Organizing technical events, mentoring junior
-                            members on projects, and guiding teams through competitive challenges.</div>
+                        <div class="quest-status completed">// QUEST COMPLETE</div>
+                        <div class="quest-title">Project Intern</div>
+                        <div class="quest-company">Cognizant &middot; Jan 2024 - Jun 2024 &middot; Bengaluru</div>
+                        <ul class="quest-points">
+                            <li><strong>LLM Security Framework:</strong> Built a security framework with Python and adversarial training that mitigated <span class="quest-hl">75% of prompt-based jailbreak attempts</span> in a controlled testing environment.</li>
+                            <li><strong>Vulnerability Assessment:</strong> Identified and patched <span class="quest-hl">4+ critical vulnerabilities</span> in LLM deployment environments.</li>
+                        </ul>
                         <div class="quest-xp">
-                            <span class="xp-tag">+400 XP</span>
+                            <span class="xp-tag">LLM Security</span>
+                            <span class="xp-tag">Adversarial ML</span>
+                            <span class="xp-tag">Python</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="sub-header reveal">// SIDE QUESTS &mdash; LEADERSHIP</div>
+                <div class="quest-log">
+
+                    <div class="quest-card reveal">
+                        <div class="quest-status completed">// QUEST COMPLETE</div>
+                        <div class="quest-title">Sr. Nexus Head</div>
+                        <div class="quest-company">Team Dhi, RVCE &middot; Jan 2023 - Mar 2026</div>
+                        <div class="quest-desc">Organized hackathons and datathons that drew 500+ participants, and mentored junior members on AI/ML projects.</div>
+                        <div class="quest-xp">
                             <span class="xp-tag">Leadership</span>
+                            <span class="xp-tag">Events</span>
                             <span class="xp-tag">Mentoring</span>
                         </div>
                     </div>
 
                     <div class="quest-card reveal">
-                        <div class="quest-status active">// ACTIVE QUEST</div>
-                        <div class="quest-title">Technical Lead</div>
-                        <div class="quest-company">Frequency Club, RVCE &middot; Dec 2024 - Apr 2026</div>
-                        <div class="quest-desc">Spearheading tech events and workshops. Guiding teams for competitions
-                            and driving tech-driven initiatives across the club.</div>
+                        <div class="quest-status completed">// QUEST COMPLETE</div>
+                        <div class="quest-title">Sr. Technical Lead</div>
+                        <div class="quest-company">Frequency Club, RVCE &middot; Aug 2023 - Mar 2026</div>
+                        <div class="quest-desc">Led and mentored 10+ ML/AI projects, giving technical direction through to real-world implementation.</div>
                         <div class="quest-xp">
-                            <span class="xp-tag">+350 XP</span>
-                            <span class="xp-tag">Events</span>
+                            <span class="xp-tag">Leadership</span>
+                            <span class="xp-tag">ML Projects</span>
                             <span class="xp-tag">Workshops</span>
                         </div>
                     </div>
@@ -1077,9 +1176,7 @@
                         href="https://github.com/Shreyasjain2/Autonomous-Search-and-Rescue-Drone" target="_blank">
                         <div class="c-tag">RL &middot; Robotics</div>
                         <div class="c-title">Autonomous Search &amp; Rescue Drone</div>
-                        <div class="c-desc">Multi-drone swarm trained with DQN/PPO for disaster zones. Integrates camera
-                            detection, thermal imaging, and audio-based voice detection for real-time survivor location.
-                        </div>
+                        <div class="c-desc">Multi-drone swarm trained with DQN/PPO for disaster zones, integrating 3 deep learning models (camera, thermal, audio). <span class="quest-hl">90%+ victim detection accuracy</span> across 50+ simulations.</div>
                         <div class="c-tech">
                             <span class="xp-tag">Python</span>
                             <span class="xp-tag">PPO / DQN</span>
@@ -1091,8 +1188,7 @@
                     <a class="cartridge reveal" href="https://github.com/Shreyasjain2/Medsurance" target="_blank">
                         <div class="c-tag">GenAI &middot; Healthcare</div>
                         <div class="c-title">Medsurance</div>
-                        <div class="c-desc">AI health assessment with a 3D avatar medical bot for insurance
-                            underwriting. Integrates custom LLMs, TTS, and hospital databases.</div>
+                        <div class="c-desc">Medical conversational AI with a 3D avatar for insurance claim processing. Cut average processing time by <span class="quest-hl">28%</span> with <span class="quest-hl">92%+ extraction accuracy</span> across 100+ real interactions.</div>
                         <div class="c-tech">
                             <span class="xp-tag">Flask</span>
                             <span class="xp-tag">Three.js</span>
@@ -1104,8 +1200,7 @@
                     <a class="cartridge reveal" href="https://github.com/Shreyasjain2/Ensembleai" target="_blank">
                         <div class="c-tag">Multi-Agent &middot; Framework</div>
                         <div class="c-title">EnsembleAI</div>
-                        <div class="c-desc">Framework for orchestrating AI agents with smart summarization, YouTube
-                            analysis, RAG, image analysis, and customized pipelines powered by Groq.</div>
+                        <div class="c-desc">Multi-agent, multimodal framework with 6+ agents for Wikipedia summarization, YouTube transcripts, web scraping, image captioning and RAG. Reduced manual research effort by <span class="quest-hl">60%+</span>.</div>
                         <div class="c-tech">
                             <span class="xp-tag">Python</span>
                             <span class="xp-tag">Multi-Agent</span>
@@ -1117,12 +1212,11 @@
                         target="_blank">
                         <div class="c-tag">CV &middot; Defence</div>
                         <div class="c-title">Tank &amp; Artillery Detection</div>
-                        <div class="c-desc">Object detection pipeline for armoured vehicles in aerial imagery using deep
-                            vision models on military datasets.</div>
+                        <div class="c-desc">Fine-tuned Microsoft Florence-2 on 7,800+ annotated surveillance images across 7 classes: <span class="quest-hl">92.4% mAP</span> at under 250 ms inference for edge deployment.</div>
                         <div class="c-tech">
                             <span class="xp-tag">Python</span>
-                            <span class="xp-tag">OpenCV</span>
-                            <span class="xp-tag">Deep Learning</span>
+                            <span class="xp-tag">Florence-2</span>
+                            <span class="xp-tag">Object Detection</span>
                         </div>
                     </a>
 
@@ -1177,27 +1271,39 @@
                         <div class="ach-badge">&#9813;</div>
                         <div>
                             <div class="ach-title">1st Place &mdash; Hackademia 2025</div>
-                            <div class="ach-detail">Won <span class="ach-hl">first place among 400+ teams</span> in a
-                                24-hour hackathon at The National College, Bengaluru.</div>
+                            <div class="ach-detail">Won <span class="ach-hl">first place among 400+ teams</span> with a reinforcement learning solution in a 24-hour hackathon at The National College, Bengaluru.</div>
                         </div>
                     </div>
 
                     <div class="ach-card reveal">
                         <div class="ach-badge">&#9830;</div>
                         <div>
-                            <div class="ach-title">Adobe DevCraft Hackathon</div>
-                            <div class="ach-detail">Tackled Real-Time Bidding with <span class="ach-hl">22GB / 8 crore+
-                                    auction bids</span>. Engineered an ML-optimized bidding strategy across 40 hours of
-                                continuous development.</div>
+                            <div class="ach-title">Adobe DevCraft Finalist</div>
+                            <div class="ach-detail"><span class="ach-hl">Top 8 among 350+ teams</span>. Built ML models for real-time ad bidding on <span class="ach-hl">22GB / 8 crore+ auction bids</span> with 99%+ accuracy.</div>
+                        </div>
+                    </div>
+
+                    <div class="ach-card reveal">
+                        <div class="ach-badge">&#9650;</div>
+                        <div>
+                            <div class="ach-title">2nd Place &mdash; Confluence (PES)</div>
+                            <div class="ach-detail">Secured <span class="ach-hl">2nd prize among 100+ teams</span> with an innovative drone solution.</div>
+                        </div>
+                    </div>
+
+                    <div class="ach-card reveal">
+                        <div class="ach-badge">&#9679;</div>
+                        <div>
+                            <div class="ach-title">Kaggle Sprint Competition</div>
+                            <div class="ach-detail">Secured <span class="ach-hl">5th place</span>. Also 2nd place at a Data Analysis &amp; Visualization workshop.</div>
                         </div>
                     </div>
 
                     <div class="ach-card reveal">
                         <div class="ach-badge">&#10003;</div>
                         <div>
-                            <div class="ach-title">DeepLearning.AI Certifications</div>
-                            <div class="ach-detail">Neural Networks and Deep Learning &middot; Generative AI with Large
-                                Language Models</div>
+                            <div class="ach-title">Certifications</div>
+                            <div class="ach-detail">Generative AI with LLMs &middot; Neural Networks and Deep Learning &middot; Supervised ML &middot; Advanced ML Algorithms &middot; Unsupervised Learning, Recommenders, RL</div>
                         </div>
                     </div>
 
@@ -1222,10 +1328,10 @@
                                 <div class="stat-bar-fill" data-w="95"></div>
                             </div><span class="stat-val">95</span>
                         </div>
-                        <div class="stat-row"><span class="stat-name">TypeScript</span>
+                        <div class="stat-row"><span class="stat-name">C#</span>
                             <div class="stat-bar-bg">
-                                <div class="stat-bar-fill cyan" data-w="75"></div>
-                            </div><span class="stat-val">75</span>
+                                <div class="stat-bar-fill cyan" data-w="72"></div>
+                            </div><span class="stat-val">72</span>
                         </div>
                         <div class="stat-row"><span class="stat-name">C / C++</span>
                             <div class="stat-bar-bg">
@@ -1234,8 +1340,37 @@
                         </div>
                         <div class="stat-row"><span class="stat-name">SQL</span>
                             <div class="stat-bar-bg">
-                                <div class="stat-bar-fill" data-w="72"></div>
-                            </div><span class="stat-val">72</span>
+                                <div class="stat-bar-fill" data-w="78"></div>
+                            </div><span class="stat-val">78</span>
+                        </div>
+                        <div class="stat-row"><span class="stat-name">TypeScript</span>
+                            <div class="stat-bar-bg">
+                                <div class="stat-bar-fill pink" data-w="70"></div>
+                            </div><span class="stat-val">70</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-group">
+                        <h4>Agents &amp; Voice AI</h4>
+                        <div class="stat-row"><span class="stat-name">LLM Agents</span>
+                            <div class="stat-bar-bg">
+                                <div class="stat-bar-fill" data-w="92"></div>
+                            </div><span class="stat-val">92</span>
+                        </div>
+                        <div class="stat-row"><span class="stat-name">Tool Calling</span>
+                            <div class="stat-bar-bg">
+                                <div class="stat-bar-fill cyan" data-w="90"></div>
+                            </div><span class="stat-val">90</span>
+                        </div>
+                        <div class="stat-row"><span class="stat-name">Voice Pipelines</span>
+                            <div class="stat-bar-bg">
+                                <div class="stat-bar-fill amber" data-w="88"></div>
+                            </div><span class="stat-val">88</span>
+                        </div>
+                        <div class="stat-row"><span class="stat-name">LLM Evals</span>
+                            <div class="stat-bar-bg">
+                                <div class="stat-bar-fill pink" data-w="86"></div>
+                            </div><span class="stat-val">86</span>
                         </div>
                     </div>
 
@@ -1243,20 +1378,20 @@
                         <h4>ML / AI</h4>
                         <div class="stat-row"><span class="stat-name">PyTorch</span>
                             <div class="stat-bar-bg">
-                                <div class="stat-bar-fill" data-w="90"></div>
-                            </div><span class="stat-val">90</span>
+                                <div class="stat-bar-fill" data-w="88"></div>
+                            </div><span class="stat-val">88</span>
+                        </div>
+                        <div class="stat-row"><span class="stat-name">Hugging Face</span>
+                            <div class="stat-bar-bg">
+                                <div class="stat-bar-fill cyan" data-w="85"></div>
+                            </div><span class="stat-val">85</span>
                         </div>
                         <div class="stat-row"><span class="stat-name">TensorFlow</span>
-                            <div class="stat-bar-bg">
-                                <div class="stat-bar-fill cyan" data-w="82"></div>
-                            </div><span class="stat-val">82</span>
-                        </div>
-                        <div class="stat-row"><span class="stat-name">Stable Baselines</span>
                             <div class="stat-bar-bg">
                                 <div class="stat-bar-fill amber" data-w="80"></div>
                             </div><span class="stat-val">80</span>
                         </div>
-                        <div class="stat-row"><span class="stat-name">Hugging Face</span>
+                        <div class="stat-row"><span class="stat-name">Stable Baselines</span>
                             <div class="stat-bar-bg">
                                 <div class="stat-bar-fill pink" data-w="78"></div>
                             </div><span class="stat-val">78</span>
@@ -1264,21 +1399,45 @@
                     </div>
 
                     <div class="stat-group">
+                        <h4>Automation &amp; Infra</h4>
+                        <div class="stat-row"><span class="stat-name">Windows UIA</span>
+                            <div class="stat-bar-bg">
+                                <div class="stat-bar-fill" data-w="90"></div>
+                            </div><span class="stat-val">90</span>
+                        </div>
+                        <div class="stat-row"><span class="stat-name">AWS</span>
+                            <div class="stat-bar-bg">
+                                <div class="stat-bar-fill cyan" data-w="75"></div>
+                            </div><span class="stat-val">75</span>
+                        </div>
+                        <div class="stat-row"><span class="stat-name">GitHub Actions</span>
+                            <div class="stat-bar-bg">
+                                <div class="stat-bar-fill amber" data-w="80"></div>
+                            </div><span class="stat-val">80</span>
+                        </div>
+                        <div class="stat-row"><span class="stat-name">Observability</span>
+                            <div class="stat-bar-bg">
+                                <div class="stat-bar-fill pink" data-w="82"></div>
+                            </div><span class="stat-val">82</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-group">
                         <h4>Frontend</h4>
                         <div class="stat-row"><span class="stat-name">React</span>
                             <div class="stat-bar-bg">
-                                <div class="stat-bar-fill cyan" data-w="80"></div>
-                            </div><span class="stat-val">80</span>
+                                <div class="stat-bar-fill cyan" data-w="78"></div>
+                            </div><span class="stat-val">78</span>
                         </div>
                         <div class="stat-row"><span class="stat-name">Three.js</span>
                             <div class="stat-bar-bg">
-                                <div class="stat-bar-fill" data-w="68"></div>
-                            </div><span class="stat-val">68</span>
+                                <div class="stat-bar-fill" data-w="65"></div>
+                            </div><span class="stat-val">65</span>
                         </div>
                         <div class="stat-row"><span class="stat-name">HTML/CSS/JS</span>
                             <div class="stat-bar-bg">
-                                <div class="stat-bar-fill amber" data-w="88"></div>
-                            </div><span class="stat-val">88</span>
+                                <div class="stat-bar-fill amber" data-w="85"></div>
+                            </div><span class="stat-val">85</span>
                         </div>
                     </div>
 
@@ -1286,18 +1445,18 @@
                         <h4>Other</h4>
                         <div class="stat-row"><span class="stat-name">Flask</span>
                             <div class="stat-bar-bg">
-                                <div class="stat-bar-fill" data-w="82"></div>
-                            </div><span class="stat-val">82</span>
+                                <div class="stat-bar-fill" data-w="80"></div>
+                            </div><span class="stat-val">80</span>
                         </div>
-                        <div class="stat-row"><span class="stat-name">OpenCV</span>
+                        <div class="stat-row"><span class="stat-name">Pandas</span>
                             <div class="stat-bar-bg">
-                                <div class="stat-bar-fill cyan" data-w="76"></div>
-                            </div><span class="stat-val">76</span>
+                                <div class="stat-bar-fill cyan" data-w="88"></div>
+                            </div><span class="stat-val">88</span>
                         </div>
                         <div class="stat-row"><span class="stat-name">Git</span>
                             <div class="stat-bar-bg">
-                                <div class="stat-bar-fill amber" data-w="85"></div>
-                            </div><span class="stat-val">85</span>
+                                <div class="stat-bar-fill amber" data-w="88"></div>
+                            </div><span class="stat-val">88</span>
                         </div>
                     </div>
 
