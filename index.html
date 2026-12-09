@@ -227,17 +227,118 @@
 
         .hero-coin-prompt {
             position: absolute;
-            bottom: 5vh;
-            left: 0;
-            width: 100%;
+            bottom: 4vh;
+            left: 50%;
+            transform: translateX(-50%);
+            width: max-content;
+            max-width: calc(100% - 32px);
             text-align: center;
-            font-family: var(--pixel);
-            font-size: 8px;
-            color: #ddd;
-            text-shadow: 1px 1px 0 #000;
-            animation: blink-prompt 1.2s step-end infinite;
-            letter-spacing: 0.08em;
+            background: rgba(10, 10, 18, 0.88);
+            border: 3px solid #fff;
+            box-shadow: 0 0 0 3px #000, 6px 6px 0 3px rgba(0, 0, 0, 0.5);
+            padding: 14px 22px 12px;
             z-index: 5;
+            pointer-events: none;
+        }
+
+        .hp-title {
+            font-family: var(--pixel);
+            font-size: 10px;
+            color: var(--amber);
+            letter-spacing: 0.12em;
+            margin-bottom: 12px;
+        }
+
+        .hp-controls {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px 20px;
+            margin-bottom: 12px;
+        }
+
+        .hp-control {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-family: var(--pixel);
+            font-size: 9px;
+            color: #fff;
+            letter-spacing: 0.06em;
+        }
+
+        .hp-control .hp-pipe {
+            color: var(--green);
+        }
+
+        .hp-key {
+            font-family: var(--mono);
+            font-size: 13px;
+            font-weight: 700;
+            color: #000;
+            background: #e8eaf0;
+            border-bottom: 3px solid #8892a4;
+            padding: 1px 7px;
+            min-width: 24px;
+            line-height: 1.5;
+        }
+
+        .hp-scroll {
+            font-family: var(--pixel);
+            font-size: 9px;
+            color: var(--cyan);
+            letter-spacing: 0.08em;
+        }
+
+        .hp-arrow {
+            display: inline-block;
+            font-family: var(--mono);
+            font-size: 14px;
+            animation: hp-bob 0.9s steps(2) infinite;
+        }
+
+        .hp-touch {
+            display: none;
+        }
+
+        @keyframes hp-bob {
+            50% {
+                transform: translateY(4px);
+            }
+        }
+
+        @media (max-height: 700px) {
+            .hero-coin-prompt {
+                bottom: 10px;
+                padding: 8px 16px;
+            }
+
+            .hp-title {
+                display: none;
+            }
+
+            .hp-controls {
+                margin-bottom: 8px;
+            }
+        }
+
+        @media (hover: none) and (pointer: coarse) {
+
+            .hp-title,
+            .hp-controls,
+            .hp-desktop {
+                display: none;
+            }
+
+            .hp-touch {
+                display: inline;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .hp-arrow {
+                animation: none;
+            }
         }
 
         @keyframes blink-prompt {
@@ -1130,7 +1231,15 @@
                     <h1>SHREYAS<br />JAIN.</h1>
                 </div>
             </div>
-            <div class="hero-coin-prompt">JUMP TO HIT THE BLOCKS!</div>
+            <div class="hero-coin-prompt">
+                <div class="hp-title">HOW TO PLAY</div>
+                <div class="hp-controls">
+                    <span class="hp-control"><span class="hp-key">&larr;</span><span class="hp-key">&rarr;</span>MOVE</span>
+                    <span class="hp-control"><span class="hp-key">SPACE</span>JUMP &amp; HIT BLOCKS</span>
+                    <span class="hp-control"><span class="hp-key">&darr;</span><span class="hp-pipe">ON THE PIPE = WARP DOWN</span></span>
+                </div>
+                <div class="hp-scroll"><span class="hp-desktop">OR JUST SCROLL DOWN</span><span class="hp-touch">SCROLL DOWN TO EXPLORE</span> <span class="hp-arrow">&#9660;</span></div>
+            </div>
         </section>
 
         <!-- ═══ ABOUT ═══ -->
