@@ -598,6 +598,119 @@
             font-weight: 700;
         }
 
+        .boss-card {
+            position: relative;
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.10), rgba(255, 60, 127, 0.06) 60%, var(--bg2));
+            border: 3px solid var(--amber);
+            box-shadow: 0 0 0 4px var(--bg), 0 0 0 6px rgba(255, 215, 0, 0.35), 0 0 40px rgba(255, 215, 0, 0.18);
+            padding: 36px 32px 28px;
+            margin-bottom: 32px;
+            animation: boss-glow 2.4s ease-in-out infinite;
+        }
+
+        @keyframes boss-glow {
+            50% {
+                box-shadow: 0 0 0 4px var(--bg), 0 0 0 6px rgba(255, 215, 0, 0.6), 0 0 64px rgba(255, 215, 0, 0.32);
+            }
+        }
+
+        .boss-ribbon {
+            position: absolute;
+            top: -14px;
+            left: 24px;
+            font-family: var(--pixel);
+            font-size: 9px;
+            color: var(--bg);
+            background: var(--amber);
+            padding: 7px 12px;
+            letter-spacing: 0.08em;
+        }
+
+        .boss-title {
+            font-family: var(--pixel);
+            font-size: 15px;
+            color: var(--text-hi);
+            line-height: 1.6;
+            margin-bottom: 6px;
+        }
+
+        .boss-sub {
+            font-family: var(--pixel);
+            font-size: 9px;
+            color: var(--pink);
+            margin-bottom: 24px;
+            letter-spacing: 0.06em;
+        }
+
+        .boss-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-bottom: 22px;
+        }
+
+        .boss-stat {
+            background: rgba(10, 10, 18, 0.7);
+            border: 2px solid rgba(255, 215, 0, 0.3);
+            padding: 16px 12px;
+            text-align: center;
+        }
+
+        .boss-stat b {
+            display: block;
+            font-family: var(--pixel);
+            font-size: 18px;
+            color: var(--amber);
+            margin-bottom: 10px;
+        }
+
+        .boss-stat span {
+            font-size: 11px;
+            color: var(--text);
+        }
+
+        .boss-desc {
+            font-size: 13px;
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        .boss-desc strong {
+            color: var(--text-hi);
+        }
+
+        .about-highlight {
+            display: inline-block;
+            margin-bottom: 18px;
+            font-family: var(--pixel);
+            font-size: 8px;
+            line-height: 1.8;
+            color: var(--bg);
+            background: var(--amber);
+            padding: 8px 12px;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .boss-card {
+                padding: 32px 20px 22px;
+            }
+
+            .boss-title {
+                font-size: 11px;
+            }
+
+            .boss-stats {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .boss-card {
+                animation: none;
+            }
+        }
+
         /* ════════════════════════════════════════════════════════════════
    SKILLS — RPG stat bars
    ════════════════════════════════════════════════════════════════ */
@@ -1000,6 +1113,7 @@
                     <span class="level-line"></span>
                 </div>
                 <div class="quest-card reveal" style="max-width:720px;">
+                    <a href="#meta-pytorch" class="about-highlight">&gt;&gt; 2&times; Grand Finalist &middot; Meta PyTorch OpenEnv Hackathon 2026</a>
                     <p style="margin-bottom:14px;">
                         Software Engineer at <span style="color:var(--cyan)">Verint</span>, Bengaluru, building
                         <span style="color:var(--green)">conversational voice AI agents</span> and
@@ -1257,13 +1371,25 @@
                 </div>
                 <div class="ach-list">
 
-                    <div class="ach-card reveal">
-                        <div class="ach-badge">&#9733;</div>
-                        <div>
-                            <div class="ach-title">Meta PyTorch Grand Finale</div>
-                            <div class="ach-detail">Selected <span class="ach-hl">twice</span> (individual + team) out
-                                of <span class="ach-hl">31,000+ teams</span>. Both submissions reached the top 800.
-                                Designed RL environments for SRE/DevOps automation agents.</div>
+                    <div class="boss-card reveal" id="meta-pytorch">
+                        <div class="boss-ribbon">BOSS LEVEL REACHED &times;2</div>
+                        <div class="boss-title">Meta PyTorch OpenEnv Hackathon 2026</div>
+                        <div class="boss-sub">// DOUBLE GRAND FINALIST &middot; BANGALORE GRAND FINALE</div>
+                        <div class="boss-stats">
+                            <div class="boss-stat"><b>2&times;</b><span>Grand Finale entries (solo + team)</span></div>
+                            <div class="boss-stat"><b>TOP 800</b><span>with both submissions</span></div>
+                            <div class="boss-stat"><b>31,000+</b><span>teams competing</span></div>
+                        </div>
+                        <div class="boss-desc">Reached the Bangalore Grand Finale <strong>twice with two independent
+                            submissions</strong>: solo and with team <em>Fishbiscuit</em>. Built
+                            <strong>OpenEnv-compliant RL environments</strong> with reward pipelines and agent evaluation
+                            loops for <strong>SRE failure recovery</strong>.</div>
+                        <div class="quest-xp">
+                            <span class="xp-tag">OpenEnv</span>
+                            <span class="xp-tag">PyTorch</span>
+                            <span class="xp-tag">Reinforcement Learning</span>
+                            <span class="xp-tag">Agent Evaluation</span>
+                            <span class="xp-tag">SRE Agents</span>
                         </div>
                     </div>
 
@@ -1271,7 +1397,7 @@
                         <div class="ach-badge">&#9813;</div>
                         <div>
                             <div class="ach-title">1st Place &mdash; Hackademia 2025</div>
-                            <div class="ach-detail">Won <span class="ach-hl">first place among 400+ teams</span> with a reinforcement learning solution in a 24-hour hackathon at The National College, Bengaluru.</div>
+                            <div class="ach-detail">Won <span class="ach-hl">first place among 400+ teams</span> with a reinforcement learning solution at The National College, Bengaluru.</div>
                         </div>
                     </div>
 
@@ -1286,7 +1412,7 @@
                     <div class="ach-card reveal">
                         <div class="ach-badge">&#9650;</div>
                         <div>
-                            <div class="ach-title">2nd Place &mdash; Confluence (PES)</div>
+                            <div class="ach-title">2nd Place &mdash; Confluence, PES University</div>
                             <div class="ach-detail">Secured <span class="ach-hl">2nd prize among 100+ teams</span> with an innovative drone solution.</div>
                         </div>
                     </div>
@@ -1295,7 +1421,15 @@
                         <div class="ach-badge">&#9679;</div>
                         <div>
                             <div class="ach-title">Kaggle Sprint Competition</div>
-                            <div class="ach-detail">Secured <span class="ach-hl">5th place</span>. Also 2nd place at a Data Analysis &amp; Visualization workshop.</div>
+                            <div class="ach-detail">Placed <span class="ach-hl">5th</span>, applying data science and ML methods.</div>
+                        </div>
+                    </div>
+
+                    <div class="ach-card reveal">
+                        <div class="ach-badge">&#9632;</div>
+                        <div>
+                            <div class="ach-title">Data Analysis &amp; Visualization Workshop</div>
+                            <div class="ach-detail">Placed <span class="ach-hl">2nd</span> for data interpretation and visualization.</div>
                         </div>
                     </div>
 
@@ -1362,15 +1496,20 @@
                                 <div class="stat-bar-fill cyan" data-w="90"></div>
                             </div><span class="stat-val">90</span>
                         </div>
-                        <div class="stat-row"><span class="stat-name">Voice Pipelines</span>
+                        <div class="stat-row"><span class="stat-name">Voice (Retell)</span>
                             <div class="stat-bar-bg">
                                 <div class="stat-bar-fill amber" data-w="88"></div>
                             </div><span class="stat-val">88</span>
                         </div>
-                        <div class="stat-row"><span class="stat-name">LLM Evals</span>
+                        <div class="stat-row"><span class="stat-name">Agent Evals</span>
                             <div class="stat-bar-bg">
                                 <div class="stat-bar-fill pink" data-w="86"></div>
                             </div><span class="stat-val">86</span>
+                        </div>
+                        <div class="stat-row"><span class="stat-name">OpenEnv / RL</span>
+                            <div class="stat-bar-bg">
+                                <div class="stat-bar-fill" data-w="85"></div>
+                            </div><span class="stat-val">85</span>
                         </div>
                     </div>
 
@@ -1395,6 +1534,11 @@
                             <div class="stat-bar-bg">
                                 <div class="stat-bar-fill pink" data-w="78"></div>
                             </div><span class="stat-val">78</span>
+                        </div>
+                        <div class="stat-row"><span class="stat-name">Scikit / Keras</span>
+                            <div class="stat-bar-bg">
+                                <div class="stat-bar-fill cyan" data-w="85"></div>
+                            </div><span class="stat-val">85</span>
                         </div>
                     </div>
 
