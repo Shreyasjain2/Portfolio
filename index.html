@@ -680,15 +680,36 @@
         }
 
         .about-highlight {
-            display: inline-block;
-            margin-bottom: 18px;
-            font-family: var(--pixel);
-            font-size: 8px;
-            line-height: 1.8;
-            color: var(--bg);
+            display: block;
+            margin: 0 auto 22px;
+            max-width: 640px;
             background: var(--amber);
-            padding: 8px 12px;
+            color: var(--bg);
+            padding: 16px 20px;
             text-decoration: none;
+            border: 3px solid var(--bg);
+            box-shadow: 0 0 0 3px var(--amber), 0 0 28px rgba(255, 215, 0, 0.25);
+            transition: transform 0.2s;
+        }
+
+        .about-highlight:hover {
+            transform: translateY(-2px);
+        }
+
+        .about-highlight .ah-title {
+            display: block;
+            font-family: var(--pixel);
+            font-size: 13px;
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+
+        .about-highlight .ah-detail {
+            display: block;
+            font-family: var(--mono);
+            font-size: 15px;
+            font-weight: 700;
+            line-height: 1.5;
         }
 
         @media (max-width: 768px) {
@@ -702,6 +723,14 @@
 
             .boss-stats {
                 grid-template-columns: 1fr;
+            }
+
+            .about-highlight .ah-title {
+                font-size: 10px;
+            }
+
+            .about-highlight .ah-detail {
+                font-size: 13px;
             }
         }
 
@@ -802,7 +831,7 @@
 
         .game-over-box {
             text-align: center;
-            max-width: 560px;
+            max-width: 640px;
             margin: 0 auto;
             padding: 48px 32px;
             background: var(--bg2);
@@ -1113,7 +1142,10 @@
                     <span class="level-line"></span>
                 </div>
                 <div class="quest-card reveal" style="max-width:720px;">
-                    <a href="#meta-pytorch" class="about-highlight">&gt;&gt; 2&times; Grand Finalist &middot; Meta PyTorch OpenEnv Hackathon 2026</a>
+                    <a href="#meta-pytorch" class="about-highlight">
+                        <span class="ah-title">2&times; GRAND FINALIST</span>
+                        <span class="ah-detail">Meta PyTorch OpenEnv Hackathon 2026 &middot; Top 800 of 31,000+ teams</span>
+                    </a>
                     <p style="margin-bottom:14px;">
                         Software Engineer at <span style="color:var(--cyan)">Verint</span>, Bengaluru, building
                         <span style="color:var(--green)">conversational voice AI agents</span> and
